@@ -833,9 +833,19 @@ function TMW:CompileOptions() -- options
 	end
 end
 
+-- strlower не трогает кириллицу: русские слова — во всех нужных регистрах
+local OPTIONS_COMMANDS = {
+	options = true, opt = true,
+	["Параметры"] = true, ["параметры"] = true, ["ПАРАМЕТРЫ"] = true,
+	["Настройки"] = true, ["настройки"] = true, ["НАСТРОЙКИ"] = true,
+}
+
 function TellMeWhen_SlashCommand(cmd)
-	cmd = strlower(tostring(cmd))
-	if cmd == strlower(L["CMD_OPTIONS"]) then
+	cmd = strtrim(tostring(cmd or ""))
+	if OPTIONS_COMMANDS[cmd] or OPTIONS_COMMANDS[strlower(cmd)] or strlower(cmd) == strlower(L["CMD_OPTIONS"]) then
+		-- панель заводится при первой сборке настроек, как по правому щелчку в LDB
+		TMW.DoInitializeOptions = true
+		TMW:CompileOptions()
 		InterfaceOptionsFrame_OpenToCategory(L["ICON_TOOLTIP1"])
 	else
 		TMW:LockToggle()
