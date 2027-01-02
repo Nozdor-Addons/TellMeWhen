@@ -298,12 +298,12 @@ TMW.BE = {	--Much of these are thanks to Malazee @ US-Dalaran's chart: http://fo
 		Bleeding = "9007;1822;1079;33745;1943;703;94009;43104;89775",
 		Incapacitated = "1776;20066;49203;217832",
 		Feared = "5782;5246;8122;10326;1513;5484;6789;207684",
-		Stunned = "1833;408;91800;5211;9005;22570;19577;56626;44572;82691;90337;853;2812;85388;64044;20549;46968;30283;20252;65929;7922;12809;50519;179057;371700",
+		Stunned = "1833;408;91800;5211;9005;22570;19577;56626;44572;82691;90337;853;2812;85388;64044;20549;46968;30283;20252;65929;7922;12809;50519;179057;371700;119381",
 		--DontMelee = "5277;871;Retaliation;Dispersion;Hand of Sacrifice;Hand of Protection;Divine Shield;Divine Protection;Ice Block;Icebound Fortitude;Cyclone;Banish",  --does somebody want to update these for me?
 		--MovementSlowed = "Incapacitating Shout;Chains of Ice;Icy Clutch;Slow;Daze;Hamstring;Piercing Howl;Wing Clip;Ice Trap;Frostbolt;Cone of Cold;Blast Wave;Mind Flay;Crippling Poison;Deadly Throw;Frost Shock;Earthbind;Curse of Exhaustion",
-		Disoriented = "19503;31661;2094;51514",
+		Disoriented = "19503;31661;2094;51514;115078",
 		Silenced = "47476;78675;34490;55021;18469;31935;15487;1330;19647;18498;25046;80483;50613;28730;69179",
-		Disarmed = "51722;676;64058;50541;91644",
+		Disarmed = "51722;676;64058;50541;91644;233759",
 		Rooted = "122;23694;58373;64695;19185;64803;4167;54706;50245;90327;16979;83301;83302;371718",
 		PhysicalDmgTaken = "30070;58683;81326;50518;55749",
 		SpellDamageTaken = "93068;1490;65142;85547;60433;34889;24844",
@@ -337,7 +337,7 @@ TMW.BE = {	--Much of these are thanks to Malazee @ US-Dalaran's chart: http://fo
 		Resistances = "19891;8185",
 	},
 	casts = {
-		Heals = "50464;5185;8936;740;2050;2060;2061;32546;596;64843;635;82326;19750;331;77472;8004;1064;73920",
+		Heals = "50464;5185;8936;740;2050;2060;2061;32546;596;64843;635;82326;19750;331;77472;8004;1064;73920;116670;115175;124682",
 		PvPSpells = "33786;339;20484;1513;982;64901;605;453;5782;5484;79268;10326;51514;118;12051",
 		Tier11Interrupts = "43088;82752;82636;83070;79710;77908;77569;80734",
 	},
@@ -355,6 +355,7 @@ TMW.GCDSpells = {
 	HUNTER=1978, -- serpent sting
 	DEATHKNIGHT=47541, -- death coil
 	DEMONHUNTER=162794, -- chaos strike
+	MONK=100780, -- tiger palm
 }
 GCDSpell = TMW.GCDSpells[pclass]
 
@@ -420,7 +421,7 @@ do -- STANCES
 
 		{class = "WARLOCK",		id = 47241},	-- Metamorphosis
 
-		{class = "DEMONHUNTER",	id = 191427},	-- Metamorphosis
+		{class = "DEMONHUNTER",	id = 371099},	-- Metamorphosis
 		{class = "DEMONHUNTER",	id = 371710},	-- Void Metamorphosis
 	}
 
